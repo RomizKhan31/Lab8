@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Smartphone",
+    "brand": "TechPro",
+    "price": 699,
+    "specs": {
+      "ram": "8GB",
+      "storage": "128GB",
+      "camera": "64MP"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Laptop",
+    "brand": "UltraNote",
+    "price": 1200,
+    "specs": {
+      "ram": "16GB",
+      "storage": "512GB",
+      "processor": "Intel i7"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Headphones",
+    "brand": "SoundWave",
+    "price": 199,
+    "specs": {
+      "type": "Wireless",
+      "noise_cancelling": true
+    }
+  }
+]

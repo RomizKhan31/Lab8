@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 8: API Integration Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>API Integration Hub</h1>
+            <p>Email Reputation & Weather Insights</p>
+        </header>
+
+        <section class="grid">
+            <!-- Email Section -->
+            <div class="card glass">
+                <div class="card-icon">📧</div>
+                <h2>Email Reputation</h2>
+                <div class="input-group">
+                    <input type="email" id="emailInput" placeholder="Enter email address...">
+                    <button id="checkEmailBtn">Check</button>
+                </div>
+                <div id="emailResult" class="result-area">
+                    <p class="placeholder-text">Enter an email to see reputation details.</p>
+                </div>
+                <details class="json-output">
+                    <summary>View Raw JSON</summary>
+                    <pre id="emailJson"></pre>
+                </details>
+            </div>
+
+            <!-- Weather Section -->
+            <div class="card glass">
+                <div class="card-icon">🌤️</div>
+                <h2>Weather Forecast</h2>
+                <div class="input-group">
+                    <input type="text" id="cityInput" placeholder="Enter city name...">
+                    <button id="checkWeatherBtn">Search</button>
+                </div>
+                <div id="weatherResult" class="result-area">
+                    <p class="placeholder-text">Search for a city to get weather data.</p>
+                </div>
+                <details class="json-output">
+                    <summary>View Raw JSON</summary>
+                    <pre id="weatherJson"></pre>
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
